@@ -1,0 +1,16 @@
+/* Extra styles for the dupe pages. Sits on top of the site's style.css */
+.compare { list-style: none; padding: 0; margin: 24px 0; }
+.compare li { background: var(--surface); border: 1px solid rgba(243, 238, 228, 0.08); border-radius: 16px; padding: 18px 20px; margin: 12px 0; }
+.compare li.orig { border-color: rgba(201, 164, 92, 0.45); }
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.row strong { font-size: 18px; line-height: 1.35; }
+.price { color: var(--gold); font-weight: 700; font-size: 22px; white-space: nowrap; }
+.compare p { margin: 6px 0 0; }
+.small { color: var(--muted); font-size: 15px; line-height: 1.5; }
+.tag { display: inline-block; color: var(--gold); border: 1px solid rgba(201, 164, 92, 0.5); border-radius: 999px; font-size: 13px; line-height: 1; padding: 5px 10px; margin-right: 6px; }
+.cta { display: inline-block; background: var(--gold); color: #0b0b0c; font-weight: 700; text-decoration: none; border-radius: 999px; padding: 12px 22px; margin-top: 8px; }
+.pagelist { padding: 0; list-style: none; }
+.pagelist li { margin: 14px 0; }
+.pagelist span { display: block; }
+h1 { overflow-wrap: break-word; }
+@media (max-width: 480px) { h1 { font-size: 31px; } .row strong { font-size: 17px; } }
